@@ -1,33 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-
-<head>
+  <head>
     <title>Biblioteca</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
+  <body>
+    <h1>Biblioteca EEGM</h1>
 
-    <h1>Sistema Biblioteca</h1>
+    <input type="text" id="titulo" placeholder="Título" />
 
-    <input type="text" id="titulo" placeholder="Título">
+    <input type="text" id="autor" placeholder="Autor" />
 
-    <input type="text" id="autor" placeholder="Autor">
+    <button onclick="cadastrarLivro()">Cadastrar</button>
 
-    <button onclick="cadastrarLivro()">
-        Cadastrar
-    </button>
+    <hr />
 
-    <hr>
-
-    <button onclick="listarLivros()">
-        Atualizar Lista
-    </button>
+    <button onclick="listarLivros()">Atualizar Lista</button>
 
     <div id="resultado"></div>
 
     <script src="script.js"></script>
-
-</body>
-
+  </body>
 </html>
