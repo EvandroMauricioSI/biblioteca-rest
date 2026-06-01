@@ -1,0 +1,24 @@
+Estrutura de pastas
+
+biblioteca-rest/
+│
+├── servidor/
+│   ├── app.py
+│   └── requirements.txt
+│
+└── cliente/
+    ├── index.html
+    ├── style.css
+    └── script.js
+
+
+Instalar dependências (macOS)
+python3 -m venv .venv
+
+source venv/bin/activate
+
+pip install -r requirements.txt
+
+python app.py
+
+Running on http://127.0.0.1:5000
